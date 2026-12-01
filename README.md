@@ -10,6 +10,9 @@ A collection of Microsoft Excel practice work, analytical techniques, and practi
 | `02-Data-Analysis-Techniques` | Lookup functions, Pivot Tables, conditional formatting, charts, and advanced analysis |
 | `03-Excel-Projects` | Practical, dataset-driven Excel projects and business analysis |
 
+## Certifications
+- Microsoft Excel for data analyst
+
 ## Skills Demonstrated
 
 - Data Cleaning and Preparation
